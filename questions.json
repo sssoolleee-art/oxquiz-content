@@ -4723,5 +4723,230 @@
     "explanation": "막걸리는 쌀뿐만 아니라 밀, 옥수수 등 다양한 곡물로 만들 수 있어요. 1960~70년대에는 쌀 부족으로 밀막걸리가 대량 생산됐고, 현재도 밀막걸리가 시중에 유통되고 있답니다.",
     "category": "food",
     "difficulty": "normal"
+  },
+  {
+    "id": "r0526",
+    "statement": "한국의 전통 음식 '냉면'은 원래 여름이 아닌 겨울철 음식이었다.",
+    "answer": true,
+    "correctRate": 0.7,
+    "explanation": "냉면은 원래 추운 겨울에 온돌방에서 즐기던 음식이었어요. 차가운 육수를 겨울에 더 맛있게 먹을 수 있었고, 여름 음식으로 자리 잡은 건 근현대 이후의 일이에요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0527",
+    "statement": "조선시대 '의녀(醫女)'제도는 태종 때 처음 도입됐다.",
+    "answer": true,
+    "correctRate": 0.33,
+    "explanation": "의녀 제도는 조선 태종 6년(1406년)에 처음 시행됐어요. 당시 여성 환자들이 남성 의원의 진료를 꺼리는 문제를 해결하기 위해 만들어진 제도예요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0528",
+    "statement": "오징어는 먹물을 뿜을 때 자신도 그 먹물에 물들어 색이 변한다.",
+    "answer": false,
+    "correctRate": 0.66,
+    "explanation": "오징어는 먹물을 적에게 뿜어 시야를 흐리게 하지만, 자신의 피부색은 색소세포(크로마토포어)로 별도로 조절해요. 먹물이 자기 몸에 달라붙어 변색되지는 않아요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0529",
+    "statement": "한국의 전통 명절 '추석'의 대표 음식 송편은 반달 모양으로 만드는 것이 전통이다.",
+    "answer": true,
+    "correctRate": 0.61,
+    "explanation": "송편은 보름달이 되어가는 반달 모양으로 빚는 것이 전통이에요. 꽉 찬 보름달보다 앞으로 채워나갈 반달이 더 희망적이라는 의미가 담겨 있다고 전해져요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0530",
+    "statement": "조선시대 '홍문관(弘文館)'은 왕실 도서관 역할과 함께 왕의 자문 기능도 담당했다.",
+    "answer": true,
+    "correctRate": 0.41,
+    "explanation": "홍문관은 궁중의 경서·사적 관리와 문서 처리를 담당하면서 동시에 왕에게 경연(經筵)을 통해 학문적 자문을 제공하는 기관이었어요. 삼사(三司)의 하나로 간쟁 역할도 했어요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0531",
+    "statement": "파인애플은 열대과일이지만 단백질 분해 효소가 있어 고기를 연하게 만드는 데 사용할 수 있다.",
+    "answer": true,
+    "correctRate": 0.36,
+    "explanation": "파인애플에는 '브로멜라인'이라는 단백질 분해 효소가 들어 있어요. 이 효소가 고기의 단백질을 분해해 육질을 부드럽게 만들어 주기 때문에 고기 요리에 활용되기도 해요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0532",
+    "statement": "한국의 전통 술 '소주'는 원래 증류식이었으며, 희석식 소주는 일제강점기 이후에 등장했다.",
+    "answer": true,
+    "correctRate": 0.5,
+    "explanation": "전통 소주는 곡물을 발효시킨 뒤 증류해 만드는 증류식 소주였어요. 현재 대중적으로 마시는 희석식 소주(에탄올+물)는 일제강점기에 곡물 부족 등의 이유로 보급됐어요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0533",
+    "statement": "지구의 대기 중에서 가장 많은 비율을 차지하는 기체는 산소다.",
+    "answer": false,
+    "correctRate": 0.51,
+    "explanation": "지구 대기의 약 78%는 질소(N₂)가 차지하고 있어요. 산소는 약 21% 정도로 두 번째로 많은 기체예요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0534",
+    "statement": "조선시대 '한글'은 창제 이후 조선 정부의 공식 문서에 바로 사용됐다.",
+    "answer": false,
+    "correctRate": 0.29,
+    "explanation": "훈민정음 창제(1443년) 이후에도 조선의 공식 문서는 오랫동안 한자로 작성됐어요. 한글이 공문서에 본격적으로 사용된 것은 1894년 갑오개혁 이후의 일이에요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0535",
+    "statement": "한국의 전통 음식 '부침개(전)'는 비 오는 날 먹고 싶어지는 이유 중 하나가 빗소리와 기름에 튀기는 소리가 비슷하기 때문이라는 설이 있다.",
+    "answer": true,
+    "correctRate": 0.71,
+    "explanation": "부침개를 기름에 부칠 때 나는 '지글지글' 소리가 빗소리와 비슷하다는 연구 결과가 있어요. 이런 청각적 연상이 비 오는 날 전 생각을 나게 한다는 설이 널리 알려져 있어요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0536",
+    "statement": "한국의 전통 혼례에서 신랑이 신부 집에 처음 가서 치르는 의식을 '납채(納采)'라고 한다.",
+    "answer": false,
+    "correctRate": 0.73,
+    "explanation": "납채는 신랑 집에서 신부 집으로 혼인을 청하는 예물과 사주를 보내는 절차예요. 신랑이 신부 집에 가서 직접 치르는 첫 의식은 '초례(醮禮)' 또는 '친영(親迎)'에 해당해요.",
+    "category": "korean",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0537",
+    "statement": "한국 최초의 국산 자동차는 1950년대에 생산됐다.",
+    "answer": true,
+    "correctRate": 0.65,
+    "explanation": "한국 최초의 국산 자동차는 1955년 '시발(始發)자동차'예요. 미군 지프 부품 등을 활용해 국내에서 처음으로 조립·생산한 자동차로, 국산차의 출발점으로 평가받아요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0538",
+    "statement": "세계에서 가장 긴 강은 아마존강이다.",
+    "answer": false,
+    "correctRate": 0.74,
+    "explanation": "세계에서 가장 긴 강은 아프리카의 나일강이에요. 나일강의 길이는 약 6,650km로, 아마존강(약 6,400km)보다 길어요. 다만 유량은 아마존강이 훨씬 많아요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0539",
+    "statement": "조선시대 '선조(宣祖)'는 조선 역대 왕 중 처음으로 방계(傍系) 혈통에서 왕위를 계승한 임금이다.",
+    "answer": true,
+    "correctRate": 0.4,
+    "explanation": "선조는 중종의 손자이자 덕흥대원군의 아들로, 명종이 후사 없이 승하하면서 처음으로 왕의 직계가 아닌 방계에서 왕위를 이어받은 임금이에요.",
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0540",
+    "statement": "사람의 눈 색깔은 멜라닌 색소의 양에 의해 결정되며, 파란 눈은 파란 색소가 있어서가 아니다.",
+    "answer": true,
+    "correctRate": 0.72,
+    "explanation": "눈 색깔은 홍채 속 멜라닌 색소량으로 결정돼요. 파란 눈은 파란 색소가 있는 게 아니라 멜라닌이 적어 빛의 산란(레일리 산란) 현상 때문에 파랗게 보이는 거예요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0541",
+    "statement": "한국의 전통 음악 '아리랑'은 유네스코 인류무형문화유산에 등재되어 있다.",
+    "answer": true,
+    "correctRate": 0.27,
+    "explanation": "한국의 아리랑은 2012년 유네스코 인류무형문화유산에 등재됐어요. 세대를 넘어 전승되며 지역마다 다양한 형태로 불리는 독창적인 민요 문화로 인정받았어요.",
+    "category": "culture",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0542",
+    "statement": "조선시대 과거 시험 중 '잡과(雜科)'는 의학·천문·법률 등 기술직을 뽑던 시험이었다.",
+    "answer": true,
+    "correctRate": 0.38,
+    "explanation": "잡과는 역과(통역), 의과(의학), 음양과(천문·지리), 율과(법률) 등 기술 분야 관리를 선발하던 시험이에요. 문과·무과·생원진사시와 함께 조선 과거제의 한 축을 이루었어요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0543",
+    "statement": "한국의 전통 발효 식품 '된장'에는 항암 효과가 있다는 과학적 연구 결과가 있다.",
+    "answer": true,
+    "correctRate": 0.39,
+    "explanation": "된장의 발효 과정에서 생성되는 각종 성분(제니스테인 등 이소플라본 계열 물질 포함)이 암세포 억제 효과를 나타낸다는 연구 결과들이 있어요. 단, 의학적 치료를 대체하는 것은 아니에요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0544",
+    "statement": "한국의 전통 명절 '설날'은 음력 1월 1일로, 양력 날짜는 매년 같다.",
+    "answer": false,
+    "correctRate": 0.39,
+    "explanation": "설날은 음력 1월 1일이기 때문에 양력 날짜는 해마다 달라져요. 보통 양력 1월 말에서 2월 중순 사이에 돌아와요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0545",
+    "statement": "한국의 전통 무예 '택견'은 유네스코 인류무형문화유산에 등재된 무예다.",
+    "answer": true,
+    "correctRate": 0.58,
+    "explanation": "택견은 2011년 유네스코 인류무형문화유산에 등재됐어요. 무예로서는 세계 최초로 단독 등재된 종목으로, 전통 한국 무예의 가치를 국제적으로 인정받은 사례예요.",
+    "category": "culture",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0546",
+    "statement": "조선시대 '규장각(奎章閣)'은 정조가 설치한 왕립 도서관 겸 학술 연구기관이다.",
+    "answer": true,
+    "correctRate": 0.33,
+    "explanation": "규장각은 정조 즉위 직후인 1776년에 설치됐어요. 왕실 자료 보관과 학문 연구는 물론, 정조가 개혁 정치를 뒷받침할 인재를 양성하는 핵심 기관으로 활용됐어요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0547",
+    "statement": "번데기는 완전변태 곤충의 유충이 성충으로 변하는 과정에서 아무런 대사 활동도 하지 않는 완전한 휴면 상태다.",
+    "answer": false,
+    "correctRate": 0.41,
+    "explanation": "번데기는 겉으로는 움직이지 않지만 내부에서 활발한 대사 활동이 일어나고 있어요. 유충의 조직이 분해되고 성충의 기관이 새로 형성되는 매우 복잡한 생물학적 과정이 진행 중이에요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0548",
+    "statement": "한국의 전통 혼례에서 '사주(四柱)'는 신부 집에서 신랑 집으로 먼저 보내는 것이다.",
+    "answer": false,
+    "correctRate": 0.65,
+    "explanation": "사주는 신랑 측에서 신랑의 생년월일시를 적어 신부 집으로 보내는 것이에요. 신부 집에서 이를 받아 혼인 여부를 결정하는 절차가 이어져요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0549",
+    "statement": "한국의 전통 음식 '호떡'은 개화기 이후 중국 상인들을 통해 전래된 음식이다.",
+    "answer": true,
+    "correctRate": 0.37,
+    "explanation": "호떡은 조선 말기 개항 이후 한반도에 들어온 중국(화교) 상인들이 전래한 것으로 알려져 있어요. 이름의 '호(胡)'도 외래, 즉 중국에서 온 떡이라는 의미를 담고 있어요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0550",
+    "statement": "조선시대 '이황(퇴계)'과 '이이(율곡)'는 같은 시대를 살았던 학자로, 직접 만나 학문을 논한 적이 있다.",
+    "answer": true,
+    "correctRate": 0.7,
+    "explanation": "이황(1501~1570)과 이이(1536~1584)는 약 35세 차이가 나지만 동시대를 살았어요. 이이가 젊었을 때 이황을 직접 방문해 학문을 논하고 가르침을 받은 기록이 남아 있어요.",
+    "category": "history",
+    "difficulty": "normal"
   }
 ]
