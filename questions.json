@@ -4948,5 +4948,230 @@
     "explanation": "이황(1501~1570)과 이이(1536~1584)는 약 35세 차이가 나지만 동시대를 살았어요. 이이가 젊었을 때 이황을 직접 방문해 학문을 논하고 가르침을 받은 기록이 남아 있어요.",
     "category": "history",
     "difficulty": "normal"
+  },
+  {
+    "id": "r0551",
+    "statement": "한국의 전통 음식 '삼합'에서 홍어, 돼지고기 수육, 묵은 김치 세 가지를 함께 먹는 방식은 전라도 지방에서 유래했다.",
+    "answer": true,
+    "correctRate": 0.34,
+    "explanation": "삼합은 전라남도 지방의 향토 음식으로, 홍어의 강한 암모니아 냄새를 돼지 수육과 묵은 김치가 중화시켜 조화로운 맛을 내는 것이 특징이에요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0552",
+    "statement": "조선시대 '포도청(捕盜廳)'은 도둑만 잡는 기관이 아니라 치안 유지와 범죄 수사를 담당하는 오늘날 경찰서와 유사한 역할을 했다.",
+    "answer": true,
+    "correctRate": 0.65,
+    "explanation": "포도청은 도둑뿐 아니라 각종 범죄 수사, 치안 유지, 죄인 체포 등 현대 경찰의 역할을 종합적으로 담당했던 기관이에요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0553",
+    "statement": "한국의 전통 악기 '해금'은 활로 현을 문질러 소리를 내는 찰현악기로, 두 줄로 이루어져 있다.",
+    "answer": true,
+    "correctRate": 0.74,
+    "explanation": "해금은 말총으로 만든 활로 두 개의 줄을 문질러 소리를 내는 찰현악기예요. 동양 악기 중 드물게 현이 두 줄뿐인 구조가 특징이에요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0554",
+    "statement": "지구에서 가장 가까운 별(태양 제외)은 알파 센타우리로, 빛의 속도로 약 1년이면 도달할 수 있다.",
+    "answer": false,
+    "correctRate": 0.75,
+    "explanation": "알파 센타우리까지의 거리는 약 4.37광년이에요. 빛의 속도로 가도 4년 이상 걸리는 엄청난 거리랍니다.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0555",
+    "statement": "한국의 전통 발효 음식 '젓갈'은 삼국시대 이전부터 먹었다는 기록이 있다.",
+    "answer": true,
+    "correctRate": 0.48,
+    "explanation": "젓갈에 관한 기록은 삼국시대 이전 고대 문헌에서도 발견되며, 오래전부터 한국인의 식생활에 자리 잡은 발효 음식이에요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0556",
+    "statement": "한국의 행정구역 중 '광역시'는 현재 총 7개다.",
+    "answer": false,
+    "correctRate": 0.33,
+    "explanation": "현재 한국의 광역시는 부산·대구·인천·광주·대전·울산으로 총 6개예요. 세종은 특별자치시로 별도 분류돼요.",
+    "category": "common",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0557",
+    "statement": "조선시대 '경국대전(經國大典)'은 세조 때 편찬을 시작해 성종 때 완성·반포됐다.",
+    "answer": true,
+    "correctRate": 0.72,
+    "explanation": "경국대전은 세조 때 편찬 작업이 시작됐고, 여러 왕을 거쳐 성종 7년(1485년)에 최종 완성·반포된 조선의 기본 법전이에요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0558",
+    "statement": "문어와 오징어는 같은 연체동물 두족류에 속하며, 둘 다 뼈가 없다.",
+    "answer": true,
+    "correctRate": 0.58,
+    "explanation": "문어와 오징어는 모두 연체동물 두족강에 속해요. 오징어에는 내각(투명한 얇은 껍데기)이 있지만, 외부에 보이는 단단한 뼈는 없어요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0559",
+    "statement": "한국의 전통 음식 '추어탕'에 사용하는 미꾸라지는 통째로 갈아 넣는 방식과 살을 발라 넣는 방식이 지역마다 다르다.",
+    "answer": true,
+    "correctRate": 0.52,
+    "explanation": "서울식 추어탕은 미꾸라지를 통째로 갈아 넣고, 남원·경상도식은 미꾸라지 살을 추려내어 넣는 방식을 써서 지역마다 차이가 있어요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0560",
+    "statement": "조선시대 왕비는 왕이 사망한 뒤 '대왕대비'가 되는 것이 원칙이었다.",
+    "answer": false,
+    "correctRate": 0.33,
+    "explanation": "왕이 사망하면 선왕의 왕비는 '왕대비'가 되고, 그보다 윗세대 왕비가 '대왕대비'예요. 대왕대비는 선왕의 어머니 혹은 할머니 격이 되는 왕비를 가리켜요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0561",
+    "statement": "한국 최초의 한글 소설은 허균이 쓴 '홍길동전'으로 학계에서 완전히 확정됐다.",
+    "answer": false,
+    "correctRate": 0.56,
+    "explanation": "홍길동전이 최초의 한글 소설이라는 주장이 있지만, 학계에서는 아직 논란이 있어요. 다른 한글 소설이 더 앞선다는 견해도 있어 확정된 사실이 아니에요.",
+    "category": "korean",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0562",
+    "statement": "한국의 전통 명주 '막걸리'는 발효 과정에서 자연적으로 탄산이 생성된다.",
+    "answer": true,
+    "correctRate": 0.37,
+    "explanation": "막걸리는 효모가 당을 분해하는 발효 과정에서 이산화탄소가 자연적으로 발생하여 특유의 탄산감이 만들어지는 발효주예요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0563",
+    "statement": "조선시대 '춘추관(春秋館)'은 나라의 역사를 기록하고 실록 편찬을 담당하는 기관이었다.",
+    "answer": true,
+    "correctRate": 0.65,
+    "explanation": "춘추관은 조선시대 역사 편찬과 기록을 담당하던 관청으로, 왕이 승하한 후 실록 편찬 작업도 주관했어요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0564",
+    "statement": "빛은 물속보다 유리 속에서 더 빠르게 이동한다.",
+    "answer": false,
+    "correctRate": 0.51,
+    "explanation": "빛의 속도는 매질의 굴절률이 클수록 느려져요. 유리의 굴절률은 물보다 크기 때문에 빛은 물속보다 유리 속에서 더 느리게 이동해요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0565",
+    "statement": "한국의 전통 혼례에서 '함'을 지고 오는 사람을 '함진아비'라고 한다.",
+    "answer": true,
+    "correctRate": 0.61,
+    "explanation": "함진아비는 신랑 측에서 신부 집으로 함을 지고 가는 사람을 가리키는 전통 용어예요. 보통 복이 많은 사람으로 선발했어요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0566",
+    "statement": "한국의 전통 음식 '김치찌개'에 참치 통조림을 넣는 조리법은 조선시대부터 내려온 전통 방식이다.",
+    "answer": false,
+    "correctRate": 0.35,
+    "explanation": "참치 통조림은 근대 이후 등장한 가공식품이에요. 참치 김치찌개는 20세기 이후 생겨난 현대적인 조리법이에요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0567",
+    "statement": "인간의 대뇌는 좌뇌와 우뇌로 나뉘며, 이 둘을 연결하는 구조물을 '뇌량(腦梁)'이라고 한다.",
+    "answer": true,
+    "correctRate": 0.64,
+    "explanation": "뇌량은 좌뇌와 우뇌를 이어주는 신경 섬유 다발로, 양쪽 뇌가 정보를 주고받을 수 있도록 연결해 주는 중요한 구조예요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0568",
+    "statement": "조선시대 '의금부(義禁府)'는 주로 양반·관리 등 신분이 높은 자의 중대 범죄를 다루던 기관이었다.",
+    "answer": true,
+    "correctRate": 0.26,
+    "explanation": "의금부는 왕명으로 반역·강상죄 등 중대 사건을 처리하던 사법 기관으로, 주로 사대부·관리의 범죄를 다루었어요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0569",
+    "statement": "한국의 전통 세시풍속에서 '백중(百中)'은 음력 7월 15일로, 농군들이 쉬며 노는 날이었다.",
+    "answer": true,
+    "correctRate": 0.48,
+    "explanation": "백중(백종)은 음력 7월 15일로, 농사일이 잠시 한숨 돌리는 시기에 머슴들도 함께 쉬며 즐기는 날이었어요. 불교의 우란분절과도 겹쳐요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0570",
+    "statement": "세계에서 국토 면적이 가장 큰 나라는 캐나다다.",
+    "answer": false,
+    "correctRate": 0.28,
+    "explanation": "세계에서 국토 면적이 가장 큰 나라는 러시아예요. 러시아의 면적은 약 1,710만㎢로 캐나다(약 998만㎢)보다 훨씬 넓어요.",
+    "category": "common",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0571",
+    "statement": "한국의 전통 놀이 '제기차기'에서 제기는 원래 엽전을 천으로 감싸 만들었다.",
+    "answer": true,
+    "correctRate": 0.46,
+    "explanation": "제기는 엽전이나 동전을 얇은 한지나 천으로 감싸 만든 것이 원형이에요. 금속의 무게감 덕분에 차기에 적합한 균형을 가졌어요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0572",
+    "statement": "한국 프로야구(KBO) 출범 연도는 1982년이다.",
+    "answer": true,
+    "correctRate": 0.37,
+    "explanation": "KBO 리그는 1982년에 6개 구단으로 출범했어요. 한국 최초의 프로 스포츠 리그 중 하나로 오랜 역사를 자랑해요.",
+    "category": "sports",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0573",
+    "statement": "조선시대 '사도세자'는 영조의 아들로, 뒤주 속에 갇혀 사망했다.",
+    "answer": true,
+    "correctRate": 0.72,
+    "explanation": "사도세자는 영조의 아들로, 1762년(임오년) 영조의 명에 의해 뒤주 속에 갇혀 8일 만에 사망했어요. 이를 임오화변이라고 해요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0574",
+    "statement": "한국의 전통 음식 '수정과'의 주재료는 계피와 생강이다.",
+    "answer": true,
+    "correctRate": 0.33,
+    "explanation": "수정과는 계피와 생강을 끓인 물에 꿀이나 설탕으로 단맛을 내고, 곶감과 잣을 띄워 마시는 전통 음청류예요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0575",
+    "statement": "남극 대륙에는 현재 어느 나라도 영토 주권을 공식적으로 행사하지 못한다.",
+    "answer": true,
+    "correctRate": 0.26,
+    "explanation": "1959년 체결된 남극 조약에 의해 남극 대륙은 어느 국가도 영유권을 주장·행사할 수 없는 평화적 과학 연구 지역으로 지정돼 있어요.",
+    "category": "common",
+    "difficulty": "normal"
   }
 ]
