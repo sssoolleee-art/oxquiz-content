@@ -5398,5 +5398,230 @@
     "explanation": "한국 프로 농구 KBL(Korea Basketball League)은 1997년에 출범했어요. 그 이전에는 실업 농구 리그가 운영됐답니다.",
     "category": "sports",
     "difficulty": "normal"
+  },
+  {
+    "id": "r0601",
+    "statement": "소나기가 내리기 전에 제비가 낮게 나는 이유는 먹잇감인 곤충이 습기 때문에 낮게 날기 때문이다.",
+    "answer": true,
+    "correctRate": 0.35,
+    "explanation": "습도가 높아지면 곤충의 날개가 무거워져 낮게 날고, 이를 잡아먹는 제비도 낮게 나는 것이 과학적으로 맞는 설명이에요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0602",
+    "statement": "조선시대 '한성부(漢城府)'는 오늘날 서울시에 해당하는 행정기관으로, 판윤(判尹)이 최고 책임자였다.",
+    "answer": true,
+    "correctRate": 0.49,
+    "explanation": "한성부는 조선의 수도 한양을 관할하던 행정기관이고, 그 수장의 직책명은 판윤이었어요. 오늘날의 서울시장과 유사한 역할을 했답니다.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0603",
+    "statement": "한국의 전통음식 '삼계탕'에 넣는 인삼은 반드시 수삼(생 인삼)이어야 효능이 있다.",
+    "answer": false,
+    "correctRate": 0.26,
+    "explanation": "삼계탕에는 수삼·건삼·홍삼 등 다양한 형태의 인삼을 사용할 수 있어요. 형태에 따라 성분이 조금 다르지만, 어떤 형태든 인삼 특유의 성분이 함유되어 있답니다.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0604",
+    "statement": "축구 경기에서 '오프사이드'는 공격수가 공보다 앞에 있으면 무조건 성립한다.",
+    "answer": false,
+    "correctRate": 0.31,
+    "explanation": "오프사이드가 성립하려면 공격수가 상대팀 최종 수비수보다 앞에 있어야 하고, 공에도 관여해야 해요. 단순히 공보다 앞에 있다고 해서 오프사이드가 되지는 않아요.",
+    "category": "sports",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0605",
+    "statement": "한국의 전통 단오절 풍습 중 '창포물에 머리 감기'는 창포의 향이 액운을 쫓는다고 여겼기 때문이다.",
+    "answer": true,
+    "correctRate": 0.7,
+    "explanation": "단오날에 창포 삶은 물로 머리를 감는 풍습은 창포의 강한 향기가 사악한 기운을 물리친다는 믿음에서 비롯됐어요. 창포는 한방에서도 살균·방충 효능으로 알려져 있답니다.",
+    "category": "culture",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0606",
+    "statement": "한반도에서 호랑이가 공식적으로 멸종된 것은 1980년대 이후로 비교적 최근의 일이다.",
+    "answer": false,
+    "correctRate": 0.32,
+    "explanation": "한반도 남쪽에서 야생 호랑이는 일제강점기인 1920년대 무렵에 사실상 사라졌고, 북한에서도 20세기 중반 이후 목격 사례가 거의 없어요. 1980년대보다 훨씬 이전에 멸종한 것으로 보는 것이 학계의 주류 견해예요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0607",
+    "statement": "조선시대 '이조전랑(吏曹銓郞)'은 정5품·정6품에 불과한 낮은 직급임에도 불구하고 고위 관직 인사에 큰 영향력을 행사했다.",
+    "answer": true,
+    "correctRate": 0.51,
+    "explanation": "이조전랑은 품계는 낮지만 삼사 관원의 추천권(통청권)과 자신의 후임을 직접 추천하는 자대권(自代權)을 가져, 조선 중기 이후 붕당정치에서 핵심 요직이었어요.",
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0608",
+    "statement": "한국의 전통음식 '잡채'는 원래 당면이 아닌 채소 중심의 볶음 요리였다.",
+    "answer": true,
+    "correctRate": 0.67,
+    "explanation": "잡채는 광해군 때 궁중에 올려진 음식으로, 처음에는 당면 없이 여러 채소를 볶아 만들었어요. 당면이 들어간 오늘날 형태의 잡채는 20세기 초 중국에서 당면이 들어온 뒤 변형된 것이랍니다.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0609",
+    "statement": "사람의 심장은 평생 동안 쉬지 않고 뛰며, 하루에 약 10만 번 박동한다.",
+    "answer": true,
+    "correctRate": 0.59,
+    "explanation": "성인 심장은 1분에 평균 60~100회 뛰는데, 이를 하루로 계산하면 약 86,400~144,000회로 대략 10만 번이에요. 심장은 잠자는 동안에도 멈추지 않고 계속 박동한답니다.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0610",
+    "statement": "한국 프로야구(KBO) 최초의 MVP 수상자는 삼성 라이온즈 소속 선수였다.",
+    "answer": false,
+    "correctRate": 0.72,
+    "explanation": "KBO가 출범한 1982년 첫 MVP는 MBC 청룡(현 LG 트윈스)의 박철순 투수였어요. 첫 MVP가 삼성 선수는 아니었답니다.",
+    "category": "sports",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0611",
+    "statement": "한국의 전통 발효음식 '고추장'은 고추가 한반도에 전래되기 전에도 존재했다.",
+    "answer": false,
+    "correctRate": 0.32,
+    "explanation": "고추장의 핵심 재료인 고추는 임진왜란 전후(16세기 말~17세기 초)에 한반도에 들어왔어요. 따라서 오늘날 형태의 고추장은 그 이전에는 존재할 수 없었답니다.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0612",
+    "statement": "조선시대 임금이 신하에게 내리는 술인 '사주(賜酒)'를 받은 신하는 반드시 그 자리에서 마셔야 하는 예법이 있었다.",
+    "answer": true,
+    "correctRate": 0.3,
+    "explanation": "임금이 하사한 술은 신하가 거절하거나 남기는 것이 예에 어긋난다고 여겼어요. 왕의 은혜를 즉시 받아들인다는 의미에서 그 자리에서 마시는 것이 원칙이었답니다.",
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0613",
+    "statement": "한국어에서 '어이없다'는 말은 원래 맷돌의 손잡이인 '어이'가 없어 맷돌을 돌릴 수 없는 상황에서 유래했다는 설이 있다.",
+    "answer": true,
+    "correctRate": 0.38,
+    "explanation": "'어이'는 맷돌 위짝 구멍에 끼워 돌리는 손잡이를 뜻하는데, 이것이 없으면 아무것도 할 수 없는 황당한 상황이 되죠. 이에서 '어이없다'가 비롯됐다는 어원설이 널리 알려져 있어요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0614",
+    "statement": "한국의 전통 한지(韓紙)는 중국의 선지(宣紙)보다 내구성이 떨어진다.",
+    "answer": false,
+    "correctRate": 0.3,
+    "explanation": "한지는 닥나무 껍질로 만들어 섬유 조직이 치밀하고 질겨서 '천 년을 가는 종이'라고 불릴 만큼 내구성이 뛰어나요. 국제적으로도 한지의 보존성이 높이 평가받고 있답니다.",
+    "category": "culture",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0615",
+    "statement": "고래는 어류가 아닌 포유류이기 때문에, 반드시 수면 위로 올라와 폐로 호흡해야 한다.",
+    "answer": true,
+    "correctRate": 0.43,
+    "explanation": "고래는 아가미가 없고 폐로 호흡하는 포유류예요. 따라서 오랜 잠수 후에는 반드시 수면으로 올라와 분기공(blow hole)을 통해 숨을 쉬어야 한답니다.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0616",
+    "statement": "조선시대 '균역법(均役法)'은 영조 때 시행된 세금 제도로, 군역 부담을 줄이기 위해 양반에게도 군포를 부과한 법이다.",
+    "answer": false,
+    "correctRate": 0.61,
+    "explanation": "균역법은 영조 때 시행된 것은 맞지만, 양반에게 군포를 부과한 것이 아니에요. 대신 농민의 군포 부담을 2필에서 1필로 줄이고, 부족한 재원은 결작·어세·선세 등으로 보충한 제도랍니다.",
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0617",
+    "statement": "한국의 전통음식 '설렁탕'은 조선시대 선농단(先農壇)에서의 제례 행사와 관련이 있다는 설이 있다.",
+    "answer": true,
+    "correctRate": 0.68,
+    "explanation": "설렁탕의 어원에 대해 조선 임금이 선농단에서 직접 농사를 짓는 행사(친경) 후 큰 솥에 소를 끓여 나눠 먹은 데서 비롯됐다는 설이 있어요. 물론 여러 어원설 중 하나랍니다.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0618",
+    "statement": "한국에서 무궁화는 국화(國花)로 법률에 명시되어 있다.",
+    "answer": false,
+    "correctRate": 0.45,
+    "explanation": "무궁화가 한국의 국화인 것은 널리 알려진 사실이지만, 이를 명시한 별도의 법률 규정은 없어요. 오랜 관습과 역사적 상징성에 의해 국화로 여겨지는 것이랍니다.",
+    "category": "common",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0619",
+    "statement": "한국의 전통 혼례에서 신부는 혼례 당일 눈물을 흘려야 복이 온다는 풍습이 일부 지역에 있었다.",
+    "answer": true,
+    "correctRate": 0.7,
+    "explanation": "일부 지역 풍습에서 신부가 혼례날 울어야 시집살이가 편하고 복을 받는다고 여겼어요. 이는 새 삶에 대한 긴장과 부모에 대한 감사를 눈물로 표현하는 의미도 담겨 있었답니다.",
+    "category": "culture",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0620",
+    "statement": "세계에서 가장 많이 쓰이는 언어(모국어 화자 기준)는 영어다.",
+    "answer": false,
+    "correctRate": 0.62,
+    "explanation": "모국어 화자 수 기준으로는 중국어(만다린)가 가장 많아요. 영어는 제2외국어 화자까지 합친 총 사용자 수에서는 상위권이지만, 모국어 화자만으로는 중국어에 미치지 못한답니다.",
+    "category": "common",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0621",
+    "statement": "조선시대 '백의종군(白衣從軍)'은 관직을 박탈당한 장수가 아무 직책 없이 군대를 따라다니며 전투에 참여하는 것을 뜻한다.",
+    "answer": true,
+    "correctRate": 0.62,
+    "explanation": "백의종군은 말 그대로 흰옷(관복이 아닌 평복)을 입고 군을 따르는 것이에요. 이순신 장군이 두 차례 백의종군한 것으로 잘 알려져 있고, 관직은 없지만 전투에는 참여할 수 있었답니다.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0622",
+    "statement": "한국의 전통음식 '깨소금'을 만들 때 참깨를 볶으면 고소한 향이 나는 이유는 열에 의해 지방이 분해되기 때문이다.",
+    "answer": false,
+    "correctRate": 0.4,
+    "explanation": "참깨를 볶을 때 고소한 향이 나는 주된 이유는 마이야르 반응과 함께 피라진 등 향기 성분이 생성되기 때문이에요. 단순히 지방이 분해돼서가 아니라 복합적인 화학 반응 덕분이랍니다.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0623",
+    "statement": "한국의 전통 세시풍속에서 '삼복(三伏)'의 초복·중복·말복은 각각 10일 간격으로 반드시 같은 간격을 유지한다.",
+    "answer": false,
+    "correctRate": 0.57,
+    "explanation": "초복과 중복은 10일 간격이지만, 중복에서 말복까지는 10일이 될 수도 있고 20일이 될 수도 있어요. 이를 '월복(越伏)'이라 하며 해에 따라 다르답니다.",
+    "category": "culture",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0624",
+    "statement": "한국어 '시치미를 떼다'는 표현은 매의 주인을 나타내는 표식인 '시치미'를 몰래 떼어내 주인 없는 매처럼 행세한 데서 유래했다.",
+    "answer": true,
+    "correctRate": 0.55,
+    "explanation": "시치미는 매사냥에서 매의 꽁지깃에 달아 소유자를 표시하던 작은 뼈 조각이에요. 남의 매를 훔친 사람이 시치미를 떼어내고 모른 척한 데서 '시치미를 떼다'는 표현이 생겨났답니다.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0625",
+    "statement": "한국 최초의 국립공원은 지리산이다.",
+    "answer": true,
+    "correctRate": 0.4,
+    "explanation": "지리산은 1967년 대한민국 최초의 국립공원으로 지정됐어요. 지리산은 경남·전남·전북에 걸친 대한민국 최대 면적의 산악형 국립공원이기도 하답니다.",
+    "category": "common",
+    "difficulty": "normal"
   }
 ]
