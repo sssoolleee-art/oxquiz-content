@@ -5623,5 +5623,230 @@
     "explanation": "지리산은 1967년 대한민국 최초의 국립공원으로 지정됐어요. 지리산은 경남·전남·전북에 걸친 대한민국 최대 면적의 산악형 국립공원이기도 하답니다.",
     "category": "common",
     "difficulty": "normal"
+  },
+  {
+    "id": "r0626",
+    "statement": "조선시대 '홍길동전'을 쓴 허균은 역모 혐의로 처형됐다.",
+    "answer": true,
+    "correctRate": 0.55,
+    "explanation": "허균은 1618년(광해군 10년) 역모를 꾀했다는 혐의로 능지처참을 당했어요. 조선시대 대표적인 개혁 사상가가 비극적인 최후를 맞은 사례예요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0627",
+    "statement": "한국의 전통 음식 '전복죽'에서 전복의 내장(간)은 버려야 하며 먹으면 안 된다.",
+    "answer": false,
+    "correctRate": 0.57,
+    "explanation": "전복의 초록빛 내장은 오히려 고소한 풍미를 더해 주는 부위로, 전복죽을 만들 때 함께 넣어 색과 맛을 내는 데 활용해요. 버리는 것이 아니라 적극적으로 사용하는 재료예요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0628",
+    "statement": "한국의 전통 절기 '소만(小滿)'은 보리가 익기 시작하는 시기로, 24절기 중 하나다.",
+    "answer": true,
+    "correctRate": 0.75,
+    "explanation": "소만은 양력 5월 21일경으로, 햇볕이 충분해지고 보리가 익어가는 시기를 뜻해요. 24절기 중 여덟 번째 절기예요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0629",
+    "statement": "인간의 위(胃)에서는 철(Fe)을 흡수할 수 없어, 철분 흡수는 대장에서만 이루어진다.",
+    "answer": false,
+    "correctRate": 0.59,
+    "explanation": "철분은 주로 소장의 십이지장과 공장 윗부분에서 흡수돼요. 대장은 철분 흡수에 거의 관여하지 않아요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0630",
+    "statement": "조선시대 '수라간(水剌間)'에서 왕의 식사를 담당하는 최고 책임자는 남성 관리였다.",
+    "answer": false,
+    "correctRate": 0.72,
+    "explanation": "수라간의 실질적인 조리는 주로 대령숙수(待令熟手)라는 남성 요리사들이 담당했지만, 왕의 수라를 직접 올리고 관리하는 역할은 상궁 등 여성 내인들이 맡았어요. 최고 책임자는 여성 상궁이었어요.",
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0631",
+    "statement": "박쥐는 눈이 거의 퇴화해 앞을 전혀 보지 못한다.",
+    "answer": false,
+    "correctRate": 0.67,
+    "explanation": "박쥐는 초음파를 이용한 반향정위(에콜로케이션)가 발달했지만, 눈이 완전히 퇴화한 것은 아니에요. 대부분의 박쥐는 빛을 감지하고 어느 정도 시각을 사용할 수 있어요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0632",
+    "statement": "한국의 전통 혼례에서 '이바지 음식'은 신부 집에서 신랑 집으로 보내는 음식이다.",
+    "answer": true,
+    "correctRate": 0.64,
+    "explanation": "이바지 음식은 혼례 후 신부 측에서 신랑 집 어른들에게 정성껏 준비해 보내는 음식이에요. 혼사를 맺은 사돈 집에 대한 예의와 감사를 표현하는 풍습이에요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0633",
+    "statement": "세계에서 가장 많은 섬을 가진 나라는 인도네시아다.",
+    "answer": false,
+    "correctRate": 0.41,
+    "explanation": "섬의 수 기준으로는 스웨덴이 약 22만여 개로 세계 최다를 기록하고 있어요. 인도네시아는 약 1만 7천여 개의 섬으로 유명하지만 최다는 아니에요.",
+    "category": "common",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0634",
+    "statement": "한국의 전통 음식 '갈비탕'과 '설렁탕'은 뼈를 고는 방식이 같다.",
+    "answer": false,
+    "correctRate": 0.27,
+    "explanation": "갈비탕은 갈비뼈를 넣고 맑게 끓여내는 반면, 설렁탕은 사골·잡뼈 등을 오래 고아 뽀얗게 우려내는 방식이에요. 사용하는 뼈의 부위와 조리 시간·방식이 달라요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0635",
+    "statement": "조선시대 '대동법(大同法)'은 광해군 때 처음 경기도에 시범 시행됐다.",
+    "answer": true,
+    "correctRate": 0.38,
+    "explanation": "대동법은 1608년 광해군 즉위 초에 이원익의 건의로 경기도에 처음 시험 도입됐어요. 이후 전국으로 확대되는 데 약 100년이 걸렸어요.",
+    "category": "history",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0636",
+    "statement": "한국어에서 '고린내'의 '고린'은 썩은 냄새를 의미하는 순우리말 형용사 어근에서 비롯됐다.",
+    "answer": true,
+    "correctRate": 0.62,
+    "explanation": "'고리다'는 기름기 있는 것이 쉬어 나는 냄새를 뜻하는 순우리말이에요. '고린내'는 '고리다'의 관형형 '고린'에 '내(냄새)'가 합쳐진 순우리말 합성어예요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0637",
+    "statement": "한국의 전통 김치 중 '깍두기'는 반드시 고춧가루를 넣어야 김치로 인정된다.",
+    "answer": false,
+    "correctRate": 0.26,
+    "explanation": "깍두기에 고춧가루를 넣는 것이 일반적이지만, 고춧가루 없이 담그는 '백깍두기'도 엄연한 전통 김치의 한 종류예요. 고춧가루 사용 여부가 김치 여부를 결정하지 않아요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0638",
+    "statement": "조선시대 '성균관(成均館)' 유생들은 왕에게 집단으로 항의하는 수단으로 '공관(空館·권당)'을 활용했다.",
+    "answer": true,
+    "correctRate": 0.36,
+    "explanation": "성균관 유생들은 왕의 정책에 불만이 있을 때 성균관을 비우고 떠나는 '권당(捲堂)'을 통해 집단적 의사 표시를 했어요. 왕도 성균관 유생들의 여론을 무시하기 어려웠어요.",
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0639",
+    "statement": "문어와 낙지는 같은 종(種)에 속하는 생물이다.",
+    "answer": false,
+    "correctRate": 0.25,
+    "explanation": "문어와 낙지는 둘 다 연체동물 두족류에 속하지만 서로 다른 종이에요. 문어는 '참문어(Octopus vulgaris)' 계열, 낙지는 'Octopus minor'로 별개의 종이에요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0640",
+    "statement": "한국의 전통 악기 '거문고'는 중국에서 전래된 악기로, 삼국시대 고구려에서 처음 사용됐다.",
+    "answer": false,
+    "correctRate": 0.54,
+    "explanation": "거문고는 고구려의 왕산악이 중국 악기를 개량해 창안했다고 삼국사기에 기록돼 있어요. 중국에서 그대로 전래된 것이 아니라 한국인이 독자적으로 발전시킨 악기예요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0641",
+    "statement": "한국의 전통 음식 '곰탕'과 '사골국'은 사용하는 소의 부위가 같다.",
+    "answer": false,
+    "correctRate": 0.4,
+    "explanation": "사골국은 소의 다리뼈(사골)만 고아 만들지만, 곰탕은 사골 외에 양지·사태·도가니 등 다양한 부위를 함께 넣어 끓여요. 사용하는 재료의 범위가 달라요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0642",
+    "statement": "조선시대 왕의 초상화인 '어진(御眞)'은 왕이 살아 있을 때만 제작됐고, 사후에는 그릴 수 없었다.",
+    "answer": false,
+    "correctRate": 0.72,
+    "explanation": "어진은 왕의 생전에 주로 제작됐지만, 사후에 기존 어진을 모사(模寫)하거나 목격자의 증언을 바탕으로 추가 제작하는 경우도 있었어요. 사후 제작이 완전히 금지된 것은 아니에요.",
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0643",
+    "statement": "인간의 콧속 점막에는 냄새를 감지하는 후각 세포가 있으며, 이 세포는 재생이 가능하다.",
+    "answer": true,
+    "correctRate": 0.71,
+    "explanation": "후각 수용체 세포는 신경세포임에도 불구하고 약 4~8주 주기로 재생되는 특이한 능력을 가지고 있어요. 뇌의 신경세포가 재생되기 어려운 것과 대조적이에요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0644",
+    "statement": "한국의 전통 세시풍속에서 '칠석(七夕)'은 음력 7월 7일로, 견우와 직녀가 만나는 날로 전해진다.",
+    "answer": true,
+    "correctRate": 0.66,
+    "explanation": "칠석은 음력 7월 7일로, 헤어져 살던 견우와 직녀가 오작교를 건너 1년에 한 번 만나는 날이라는 설화와 함께 전해져요. 이날 비가 오면 두 사람의 눈물이라고 여기기도 했어요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0645",
+    "statement": "한국의 전통 음식 '동치미'는 겨울에만 담글 수 있으며, 여름에는 발효가 되지 않는다.",
+    "answer": false,
+    "correctRate": 0.29,
+    "explanation": "동치미는 원래 겨울 김장 때 담그는 음식이지만, 발효 자체는 온도만 맞으면 계절에 관계없이 가능해요. 다만 너무 빨리 익어 맛이 달라질 수 있어요.",
+    "category": "food",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0646",
+    "statement": "한국 최초의 여성 의사는 일제강점기에 등장했다.",
+    "answer": true,
+    "correctRate": 0.52,
+    "explanation": "한국 최초의 여성 의사로 알려진 김점동(박에스더)은 1900년 미국에서 의학 학위를 취득하고 귀국해 의료 활동을 펼쳤어요. 일제강점기(1910년) 이전이지만 개화기와 맞닿아 있는 시기예요.",
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "id": "r0647",
+    "statement": "한국어에서 '사달이 나다'의 '사달'은 한자어 '사단(事端)'에서 변형된 말이다.",
+    "answer": true,
+    "correctRate": 0.62,
+    "explanation": "'사달'은 한자어 '사단(事端·일의 실마리, 사고)'이 구어적으로 변화한 말이에요. '사단이 나다'가 '사달이 나다'로 굳어진 것으로 국어학계에서는 보고 있어요.",
+    "category": "korean",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0648",
+    "statement": "지구의 자전 속도는 적도 지방보다 극지방에서 더 빠르다.",
+    "answer": false,
+    "correctRate": 0.63,
+    "explanation": "지구는 자전할 때 극지방 쪽으로 갈수록 반지름이 작아지므로 선속도(이동 거리)는 느려요. 적도 지방의 자전 선속도는 약 시속 1,670km인 반면 극지방은 거의 0에 가까워요.",
+    "category": "science",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0649",
+    "statement": "한국의 전통 놀이 '투호(投壺)'는 원래 중국에서 전래된 놀이다.",
+    "answer": true,
+    "correctRate": 0.51,
+    "explanation": "투호는 중국 고대에서 시작된 놀이로 삼국시대에 한반도에 전래됐어요. 화살 모양의 막대기를 항아리에 던져 넣는 방식으로, 조선시대 궁중과 양반가에서 즐기던 놀이예요.",
+    "category": "culture",
+    "difficulty": "normal"
+  },
+  {
+    "id": "r0650",
+    "statement": "조선시대 '삼강행실도(三綱行實圖)'는 세종 때 처음 편찬됐다.",
+    "answer": true,
+    "correctRate": 0.61,
+    "explanation": "삼강행실도는 1434년(세종 16년) 집현전 부제학 설순 등이 편찬한 책으로, 충신·효자·열녀의 행실을 그림과 함께 소개해 백성들의 도덕 교육에 활용됐어요.",
+    "category": "history",
+    "difficulty": "normal"
   }
 ]
